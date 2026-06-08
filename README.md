@@ -7,7 +7,7 @@ This project focuses on analyzing Human Resource (HR) data using Microsoft Excel
 ## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="dashboard.png" alt="Screenshot 2026-06-08 143033.png" width="1000"/>
+  <img src="Screenshot 2026-06-08 143033.png" alt="Screenshot 2026-06-08 143033.png" width="1000"/>
 </p>
 
 ---
